@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577061419603",
+    "project_id": "love-net-chat",
+    "storage_bucket": "love-net-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577061419603:android:0408a2bb8ceae4c55e64a6",
+        "android_client_info": {
+          "package_name": "com.example.love"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdzaA51XwFy1ziHqvErTUTZVHD8DeK9sc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
